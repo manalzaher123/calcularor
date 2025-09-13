@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>اله حاسبة</title>
+</head>
+<body>
+    <div class="container">
+        <h2>اله حاسبة</h2>
+        <input type="number" id="num1" placeholder="ادخل الرقم الاول"><br>
+        <input type="number" id="num2" placeholder="ادخل الرقم الثاني"><br>
+        <select  id="operators">
+            <option value="+">اجمع</option>
+            <option value="-">اطرح</option>
+            <option value="*">اضرب</option>
+            <option value="/">اقسم</option>
+        </select><br>
+        <button type="submit" id="resultbtn" onclick="calc()">احسب</button>
+        <h2>النتيجة :</h2>
+        <span id="resultspan"></span>
+
+    </div>
+
+
+
+
+
+
+    <script src="cal.js"></script>
+</body>
+</html>
